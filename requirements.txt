@@ -1,0 +1,16 @@
+# 核心依赖（必需）- 支持 Word、PPT、JPG 互转
+python-docx>=0.8.11
+python-pptx>=0.6.21
+Pillow>=9.0.0
+
+# PDF 转换依赖（可选）- 支持 PDF 相关转换
+pdf2docx>=0.5.6
+docx2pdf>=0.1.8
+pymupdf>=1.23.0
+
+# Excel 转换依赖（可选）- 支持 Excel 相关转换
+openpyxl>=3.0.9
+pdfplumber>=0.7.0
+
+# OCR 依赖（可选）- 支持 JPG 识别文字
+# pytesseract>=0.3.10  # 需要单独安装 Tesseract OCR 软件
