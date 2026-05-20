@@ -50,9 +50,11 @@ desktop.ini
 *.jpeg
 *.png
 _images/
+test_*/
 test_*.docx
 test_*.pdf
 test_*.xlsx
+test_*.jpg
 
 # PyInstaller
 *.spec
